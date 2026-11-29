@@ -1,0 +1,7 @@
+{
+  "buildCommand": "mkdir -p public && cp -r ../Frontend/static public/static",
+  "outputDirectory": "public",
+  "rewrites": [
+    { "source": "/(.*)", "destination": "https://konektya.onrender.com/$1" }
+  ]
+}
